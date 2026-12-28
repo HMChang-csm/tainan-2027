@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台南 2027 元旦住宿整理｜類似走馬瀨農場（4大4小・2間房）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f4ee;
+      --surface: #ffffff;
+      --surface-soft: #f0ece2;
+      --text: #1f2a24;
+      --muted: #5c6b62;
+      --border: #e2ddd0;
+      --primary: #2d5a42;
+      --primary-hover: #214431;
+      --ok-bg: #e6f4ea;
+      --ok-text: #1d6b38;
+      --warn-bg: #fff4df;
+      --warn-text: #945d00;
+      --phone-bg: #e8f0fe;
+      --phone-text: #1a56b0;
+      --full-bg: #fce8e6;
+      --full-text: #a52714;
+      --shadow: 0 8px 24px rgba(31, 42, 36, 0.06);
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1f4531 0%, #32664a 60%, #4b7d5d 100%);
+      color: #fff;
+      padding: 44px 20px 38px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(26px, 4.5vw, 38px);
+      font-weight: 900;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      opacity: 0.92;
+      max-width: 680px;
+      margin: 0 auto 22px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    main {
+      max-width: 960px;
+      margin: -18px auto 60px;
+      padding: 0 16px;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: 24px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .stat-ok .stat-num { color: var(--ok-text); }
+    .stat-warn .stat-num { color: var(--warn-text); }
+    .stat-phone .stat-num { color: var(--phone-text); }
+    .stat-full .stat-num { color: var(--full-text); }
+
+    .tip-box {
+      background: #eef5f0;
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 14.5px;
+      margin-bottom: 24px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .filter-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(31, 42, 36, 0.09);
+    }
+
+    .card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .card-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .card-title {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .card-loc {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-ok { background: var(--ok-bg); color: var(--ok-text); }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .badge-phone { background: var(--phone-bg); color: var(--phone-text); }
+    .badge-full { background: var(--full-bg); color: var(--full-text); }
+
+    .card-desc {
+      font-size: 14.5px;
+      color: #2f3c35;
+      margin-bottom: 12px;
+    }
+
+    .info-grid {
+      background: var(--surface-soft);
+      border-radius: 12px;
+      padding: 12px 15px;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .info-row strong {
+      color: var(--text);
+    }
+
+    .note {
+      font-size: 13px;
+      color: #6b5836;
+      background: #fff9ec;
+      border: 1px solid #f0e1be;
+      border-radius: 10px;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+
+    .btn-outline:hover { background: #eef5f0; }
+
+    .btn-phone {
+      background: var(--phone-bg);
+      color: var(--phone-text);
+      border: 1.5px solid #c5dafc;
+    }
+
+    .btn-phone:hover { background: #d6e6fd; }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 800;
+      margin: 34px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 13.5px;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    footer {
+      max-width: 960px;
+      margin: 0 auto 40px;
+      padding: 0 16px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 680px) {
+      .summary-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .card {
+        padding: 16px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">台南元旦親子旅遊住宿整理</div>
+      <h1>台南類似走馬瀨農場的住宿清單</h1>
+      <p class="hero-sub">整理台南具有大園區、自然生態或親子活動空間，且可住宿的休閒農場與渡假村空房狀況，方便同行家人直接討論與訂房。</p>
+      <div class="meta-pills">
+        <span class="meta-pill">入住：2027/01/01（五）～01/03（日）</span>
+        <span class="meta-pill">人數：4 大 4 小（4、4、8、10 歲）</span>
+        <span class="meta-pill">需求：2 間房（四人房／家庭房）</span>
+        <span class="meta-pill">查詢時間：2026/12/28</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary-strip" aria-label="狀態統計">
+      <div class="stat-card stat-ok">
+        <div class="stat-num">2</div>
+        <div class="stat-label">線上確認兩晚有房</div>
+      </div>
+      <div class="stat-card stat-warn">
+        <div class="stat-num">1</div>
+        <div class="stat-label">僅 1/2 單晚有 2 間四人房</div>
+      </div>
+      <div class="stat-card stat-phone">
+        <div class="stat-num">3</div>
+        <div class="stat-label">需電話詢問空房</div>
+      </div>
+      <div class="stat-card stat-full">
+        <div class="stat-num">2</div>
+        <div class="stat-label">已確認客滿</div>
+      </div>
+    </section>
+
+    <div class="tip-box">
+      <strong>行動建議：</strong>如果想先確保有地方住，<strong>救國團曾文青年活動中心</strong>（2 間家庭套房）目前線上可直接預訂；如果希望有完整「大農場＋動物＋SPA」體驗，建議優先致電 <strong>大坑休閒農場</strong>（06-594-1555）與 <strong>南元花園休閒農場</strong>（06-699-0726）詢問元旦是否還有釋出房。
+    </div>
+
+    <div class="filters" role="tablist" aria-label="篩選狀態">
+      <button class="filter-btn active" data-filter="all">全部 (8)</button>
+      <button class="filter-btn" data-filter="ok">線上兩晚可訂 (2)</button>
+      <button class="filter-btn" data-filter="warn">僅 1/2 有房 (1)</button>
+      <button class="filter-btn" data-filter="phone">需電話確認 (3)</button>
+      <button class="filter-btn" data-filter="full">已客滿 (2)</button>
+    </div>
+
+    <section class="cards" id="cards">
+      <!-- 1. 救國團曾文青年活動中心 -->
+      <article class="card" data-status="ok">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">救國團曾文青年活動中心（曾文露樹行旅）</h2>
+            <div class="card-loc">台南市楠西區（曾文水庫園區內）｜相似度 ★★★★☆</div>
+          </div>
+          <span class="badge badge-ok">● 線上兩晚可訂</span>
+        </div>
+        <p class="card-desc">佔地約 7 公頃，位於曾文水庫風景區內，有生態園區、免費腳踏車、烤肉區。氛圍很接近走馬瀨的戶外自然感，白天可搭遊湖船或開車前往走馬瀨農場。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>1/1～1/3（兩晚）有 2 間「家庭套房」。</div>
+          <div class="info-row"><strong>參考價格：</strong>約 <strong>NT$4,052／晚</strong>（含稅約 NT$4,477／晚，含早餐）。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.booking.com/hotel/tw/jiu-guo-tuan-ceng-wen-qing-nian-huo-dong-zhong-xin.zh-tw.html" target="_blank" rel="noopener">Booking.com 訂房</a>
+          <a class="btn btn-outline" href="https://tsengwen.cyh.org.tw/" target="_blank" rel="noopener">官方網站</a>
+          <a class="btn btn-phone" href="tel:065753431">📞 06-575-3431</a>
+        </div>
+      </article>
+
+      <!-- 2. 自在緣香草民宿 -->
+      <article class="card" data-status="ok">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">自在緣香草民宿</h2>
+            <div class="card-loc">台南市玉井區｜鄰近玉井／走馬瀨一帶（偏民宿型）</div>
+          </div>
+          <span class="badge badge-ok">● 線上兩晚可訂</span>
+        </div>
+        <p class="card-desc">屬於鄉村香草民宿，園區規模不像走馬瀨那麼大，但位置靠近玉井與走馬瀨農場，適合「白天玩農場、晚上住附近」的行程安排。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>1/1～1/3（兩晚）有 2 間「四人房（附私人衛浴）」。</div>
+          <div class="info-row"><strong>參考價格：</strong>2 間合計約 <strong>NT$5,714／晚</strong>（含早餐）。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.booking.com/searchresults.zh-tw.html?ss=%E8%87%AA%E5%9C%A8%E7%B7%A3%E9%A6%99%E8%8D%89%E6%B0%91%E5%AE%BF&checkin=2027-01-01&checkout=2027-01-03&group_adults=4&no_rooms=2&group_children=4&age=4&age=4&age=8&age=10" target="_blank" rel="noopener">前往 Booking.com 搜尋</a>
+        </div>
+      </article>
+
+      <!-- 3. 台糖柳營尖山埤渡假村 -->
+      <article class="card" data-status="warn">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">台糖柳營尖山埤渡假村</h2>
+            <div class="card-loc">台南市柳營區｜相似度 ★★★★★</div>
+          </div>
+          <span class="badge badge-warn">● 僅 1/2 單晚有 2 間四人房</span>
+        </div>
+        <p class="card-desc">環湖大園區、遊湖、森林步道、獨棟小木屋，是台南最像走馬瀨的渡假村型園區之一。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>1/1～1/3 連住：</strong>僅剩 1 間「標準四人房」（NT$5,576／晚，兩晚含服務費約 NT$12,322，另有雙人房）。</div>
+          <div class="info-row"><strong>1/2 單晚：</strong>有 <strong>1 間標準四人房</strong>（NT$5,576／晚）＋ <strong>1 間四人小木屋</strong>（兩張雙人床，NT$4,970／晚，含服務費約 NT$5,492）。</div>
+        </div>
+        <div class="note">提醒：Booking.com 會將 6 歲以上孩童視同成人計算，下訂前請確認人數與加價規定；也建議直接打電話詢問是否有保留房。</div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.booking.com/hotel/tw/tai-tang-jian-shan-pi-jiang-nan-du-jia-cun.zh-tw.html?checkin=2027-01-01&checkout=2027-01-03&group_adults=4&no_rooms=2&group_children=4&age=4&age=4&age=8&age=10&selected_currency=TWD" target="_blank" rel="noopener">Booking.com 訂房</a>
+          <a class="btn btn-phone" href="tel:066233888">📞 06-623-3888 #2</a>
+        </div>
+      </article>
+
+      <!-- 4. 大坑休閒農場 -->
+      <article class="card" data-status="phone">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">大坑休閒農場</h2>
+            <div class="card-loc">台南市新化區｜相似度 ★★★★★（親子首推）</div>
+          </div>
+          <span class="badge badge-phone">● 僅接受電話訂房</span>
+        </div>
+        <p class="card-desc">親子互動性非常強，有餵動物、山泉 SPA、高空滑車／繩索吊橋與竹林步道，4～10 歲小孩會玩得很開心。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>無線上訂房系統，需電話確認元旦空房。</div>
+          <div class="info-row"><strong>假日參考房價（含門票、早餐、SPA）：</strong>森林原木屋四人房 NT$4,800、歐式別墅一館 NT$5,600、二館 NT$6,200、和式八人通鋪 NT$6,400。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-phone" href="tel:065941555">📞 06-594-1555</a>
+          <a class="btn btn-phone" href="tel:065940121">📞 06-594-0121</a>
+          <a class="btn btn-outline" href="https://www.idakeng.com.tw/charges/" target="_blank" rel="noopener">房價與園區介紹</a>
+        </div>
+      </article>
+
+      <!-- 5. 南元花園休閒農場 -->
+      <article class="card" data-status="phone">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">南元花園休閒農場</h2>
+            <div class="card-loc">台南市柳營區｜相似度 ★★★★★</div>
+          </div>
+          <span class="badge badge-phone">● 需電話確認</span>
+        </div>
+        <p class="card-desc">佔地超過 30 公頃，有青青草原、鳥園／動物島、湖上渡假村木屋，是台南規模與整體氛圍最像走馬瀨的地方。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>Booking.com、四方通行與雄獅旅遊目前皆查無適用專案，建議直接致電詢問 1/1～1/2 空房。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-phone" href="tel:066990726">📞 06-699-0726</a>
+        </div>
+      </article>
+
+      <!-- 6. 烏山頭湖境渡假會館 -->
+      <article class="card" data-status="phone">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">烏山頭湖境渡假會館</h2>
+            <div class="card-loc">台南市官田區（烏山頭水庫園區內）｜相似度 ★★★★☆</div>
+          </div>
+          <span class="badge badge-phone">● 需電話確認</span>
+        </div>
+        <p class="card-desc">位於烏山頭水庫園區內，擁有湖景與大草坪，靠近八田與一紀念園區。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>四方通行顯示 2027 年 1 月未開放線上預訂，需改以電話洽詢。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-outline" href="https://www.easytravel.com.tw/ehotel/default.aspx?n=8654" target="_blank" rel="noopener">查看四方通行頁面</a>
+        </div>
+      </article>
+
+      <!-- 7. 仙湖休閒農場 -->
+      <article class="card" data-status="full">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">仙湖休閒農場</h2>
+            <div class="card-loc">台南市東山區｜質感山林農場</div>
+          </div>
+          <span class="badge badge-full">● 1/1、1/2 皆已客滿</span>
+        </div>
+        <p class="card-desc">山林景觀與無邊際泳池非常受歡迎，也有可愛動物與焙灶寮特色房型。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>官網訂房系統與 Booking.com 顯示 1/1、1/2 皆無空房（最早可訂日期為 1/3 起）。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-outline" href="https://senwho.com.tw/%E5%AE%BF/" target="_blank" rel="noopener">官方住宿頁</a>
+        </div>
+      </article>
+
+      <!-- 8. 凱撒趣淘漫旅-台南 -->
+      <article class="card" data-status="full">
+        <div class="card-top">
+          <div class="card-title-group">
+            <h2 class="card-title">凱撒趣淘漫旅-台南</h2>
+            <div class="card-loc">台南市楠西區（曾文水庫園區內）｜冒險型渡假飯店</div>
+          </div>
+          <span class="badge badge-full">● 1/1、1/2 皆已客滿</span>
+        </div>
+        <p class="card-desc">主打高空滑索、自由落體等冒險體驗與戶外椰林泳池，深受親子家庭喜愛。</p>
+        <div class="info-grid">
+          <div class="info-row"><strong>空房狀況：</strong>官網訂房系統與 Booking.com 顯示 1/1～1/3 連住及單晚皆已額滿。</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-outline" href="https://tainan.chamcham.com.tw/" target="_blank" rel="noopener">官方網站</a>
+        </div>
+      </article>
+    </section>
+
+    <h2 class="section-title">快速對照表</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>地點</th>
+            <th>區域</th>
+            <th>像走馬瀨程度</th>
+            <th>1/1–1/2 兩晚（2間房）</th>
+            <th>參考價格／聯絡方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>救國團曾文青年活動中心</strong></td>
+            <td>楠西區</td>
+            <td>★★★★☆</td>
+            <td><span class="badge badge-ok">有空房</span></td>
+            <td>約 NT$4,052／晚（含稅約 NT$4,477）</td>
+          </tr>
+          <tr>
+            <td><strong>自在緣香草民宿</strong></td>
+            <td>玉井區</td>
+            <td>★★☆☆☆（民宿）</td>
+            <td><span class="badge badge-ok">有空房</span></td>
+            <td>2 間合計約 NT$5,714／晚</td>
+          </tr>
+          <tr>
+            <td><strong>台糖柳營尖山埤渡假村</strong></td>
+            <td>柳營區</td>
+            <td>★★★★★</td>
+            <td><span class="badge badge-warn">僅 1/2 單晚夠兩間</span></td>
+            <td>四人房 NT$5,576／木屋 NT$4,970</td>
+          </tr>
+          <tr>
+            <td><strong>大坑休閒農場</strong></td>
+            <td>新化區</td>
+            <td>★★★★★</td>
+            <td><span class="badge badge-phone">需電洽</span></td>
+            <td>06-594-1555（假日 NT$4,800 起）</td>
+          </tr>
+          <tr>
+            <td><strong>南元花園休閒農場</strong></td>
+            <td>柳營區</td>
+            <td>★★★★★</td>
+            <td><span class="badge badge-phone">需電洽</span></td>
+            <td>06-699-0726</td>
+          </tr>
+          <tr>
+            <td><strong>烏山頭湖境渡假會館</strong></td>
+            <td>官田區</td>
+            <td>★★★★☆</td>
+            <td><span class="badge badge-phone">需電洽</span></td>
+            <td>四方通行頁面電洽</td>
+          </tr>
+          <tr>
+            <td><strong>仙湖休閒農場</strong></td>
+            <td>東山區</td>
+            <td>★★★★☆</td>
+            <td><span class="badge badge-full">客滿</span></td>
+            <td>官網顯示 1/3 起才有房</td>
+          </tr>
+          <tr>
+            <td><strong>凱撒趣淘漫旅-台南</strong></td>
+            <td>楠西區</td>
+            <td>★★★★☆</td>
+            <td><span class="badge badge-full">客滿</span></td>
+            <td>官網與 Booking.com 皆滿</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>房況與價格係依 <strong>2026/12/28</strong> 查詢結果整理，連假期間庫存變動快速，實際可訂狀況、孩童加價與房價請以各飯店官網／訂房平台或電話確認為準。</p>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.status === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

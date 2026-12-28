@@ -140,6 +140,11 @@
       color: #7dd3fc; background: rgba(56,189,248,0.16); border: 1px solid rgba(56,189,248,0.35);
       padding: 1px 7px; border-radius: 6px;
     }
+    .warn-inline {
+      display: inline-block; font-size: 0.74rem; font-weight: 800;
+      color: #fda4af; background: rgba(244,63,94,0.16); border: 1px solid rgba(244,63,94,0.35);
+      padding: 1px 7px; border-radius: 6px;
+    }
     .stop-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
     .act-btn {
       flex: 1 1 auto; min-height: 40px;
@@ -304,6 +309,7 @@
     [data-theme="light"] .cat-move { background: #e0f2fe; color: #0369a1; }
     [data-theme="light"] .cat-charge { background: #cffafe; color: #0e7490; }
     [data-theme="light"] .dist-inline { color: #0369a1; background: #e0f2fe; border-color: #7dd3fc; }
+    [data-theme="light"] .warn-inline { color: #be123c; background: #ffe4e6; border-color: #fda4af; }
     [data-theme="light"] .act-btn { background: #f1f5f9; border-color: #cbd5e1; color: #0f172a; }
     [data-theme="light"] .act-nav { background: #e0f2fe; border-color: #7dd3fc; color: #0369a1; }
     [data-theme="light"] .act-tel { background: #d1fae5; border-color: #6ee7b7; color: #047857; }
@@ -358,30 +364,30 @@
       <div class="seg">
         <button class="seg-btn active" onclick="switchDay('d1', this)">
           <span class="d-top">1/1 五</span>
-          <span class="d-sub">水道→走馬瀨</span>
+          <span class="d-sub">牛肉湯→入住</span>
         </button>
         <button class="seg-btn" onclick="switchDay('d2', this)">
           <span class="d-top">1/2 六</span>
-          <span class="d-sub">農場→梅嶺</span>
+          <span class="d-sub">全日走馬瀨</span>
         </button>
         <button class="seg-btn" onclick="switchDay('d3', this)">
           <span class="d-top">1/3 日</span>
-          <span class="d-sub">烏山頭→賦歸</span>
+          <span class="d-sub">烏山頭→牛鍋</span>
         </button>
       </div>
 
       <!-- Day 1: 1/1 -->
       <div id="d1" class="day-panel active">
         <div class="day-banner">
-          <h2>Day 1｜南下 → 善化／水道 → 走馬瀨農場</h2>
-          <p>元旦連假輕鬆出發，先去水道博物館放電，15:00 入住蘭花會館。</p>
+          <h2>Day 1｜南下 → 善化牛肉湯 → 水道 → 走馬瀨</h2>
+          <p>中午吃善化現沖溫體牛，下午去水道博物館放電，15:00 入住蘭花會館。</p>
           <div class="chip-row">
-            <span class="chip">🎆 元旦連假</span>
+            <span class="chip">🥩 善化溫體牛</span>
             <span class="chip">🏨 蘭花會館（精緻四人房）</span>
           </div>
         </div>
         <div class="day-map-card">
-          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 東山補電 → ② 善化午餐 → ③ 水道博物館 → ④ 走馬瀨</span></div>
+          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 東山補電 → ② 合化牛肉湯 → ③ 水道博物館 → ④ 走馬瀨</span></div>
           <div id="dmap-d1" class="day-map-canvas"></div>
         </div>
 
@@ -396,12 +402,12 @@
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">11:45–12:45</span><span class="cat-pill cat-food">午餐</span></div>
-          <div class="stop-title">善化市區溫體牛肉湯／小吃</div>
-          <div class="stop-desc">善化是台南溫體牛重鎮，從國 3 下來順路吃午餐，車程往水道博物館 <span class="dist-inline">約 15 分</span>。</div>
+          <div class="stop-top"><span class="time-pill">11:45–12:45</span><span class="cat-pill cat-food">午餐・溫體牛</span></div>
+          <div class="stop-title">善化｜合化牛肉湯＆爐（非阿裕）</div>
+          <div class="stop-desc">評分 <strong>4.6</strong>｜台南市善化區三民路 1-43 號。週五 <strong>10:30–14:00</strong>。溫體牛肉嫩鮮甜，<strong>白飯＋鳥蛋肉燥飯＋麥茶無限續</strong>，小朋友超愛，路邊白線好停車！<br />往水道博物館 <span class="dist-inline">約 15 分</span>。</div>
           <div class="stop-actions">
-            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=善化+溫體牛肉湯" target="_blank" rel="noopener">🧭 找附近牛肉湯</a>
-            <button class="act-btn" onclick="jumpToMap('shanhua_beef')">🗺️ 看地圖</button>
+            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=合化牛肉湯+台南市善化區三民路1-43號" target="_blank" rel="noopener">🧭 導航合化牛肉湯</a>
+            <button class="act-btn" onclick="jumpToMap('hehua_beef')">🗺️ 看地圖</button>
           </div>
         </article>
 
@@ -418,7 +424,7 @@
         <article class="stop-card">
           <div class="stop-top"><span class="time-pill">15:00 入住</span><span class="cat-pill cat-hotel">住宿</span></div>
           <div class="stop-title">走馬瀨農場｜蘭花會館 Check-in</div>
-          <div class="stop-desc">已預訂「<strong>116好想兔假X瑞貝卡</strong>」專案｜精緻四人房（1/1 晚 NT$4,399），含<strong>免費入園門票與停車</strong>。放好行李先帶小朋友去大草原玩滑草券、射箭與田園藝品館！</div>
+          <div class="stop-desc">「<strong>116好想兔假X瑞貝卡</strong>」專案｜精緻四人房（1/1 晚 NT$4,399），含<strong>免費入園門票與停車</strong>。辦理入住時先確認特技秀場次、領取「好想兔」限定禮與體驗券，傍晚可先去大草原散步！</div>
           <div class="stop-actions">
             <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=走馬瀨農場+台南市大內區二溪里其子瓦60號" target="_blank" rel="noopener">🧭 導航走馬瀨</a>
             <a class="act-btn act-tel" href="tel:065760121">📞 06-5760121</a>
@@ -427,10 +433,10 @@
 
         <article class="stop-card">
           <div class="stop-top"><span class="time-pill">18:00–19:30</span><span class="cat-pill cat-food">晚餐</span></div>
-          <div class="stop-title">農場餐廳 或 玉井市區晚餐</div>
-          <div class="stop-desc">不想移動可直接吃農場餐廳；想換口味開車到玉井市區 <span class="dist-inline">約 10 分</span>，選擇更多。</div>
+          <div class="stop-title">農場餐廳 或 善化阿牛仔牛肉湯</div>
+          <div class="stop-desc">不想移動可直接吃農場餐廳；想繼續吃牛肉湯可開車至善化 <strong>阿牛仔牛肉湯</strong>（4.5 分，週五 11:00–21:30，距走馬瀨 <span class="dist-inline">約 20 分</span>）。</div>
           <div class="stop-actions">
-            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=玉井老街+美食" target="_blank" rel="noopener">🧭 玉井找吃的</a>
+            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=阿牛仔牛肉湯+善化店+中華路170號" target="_blank" rel="noopener">🧭 阿牛仔牛肉湯</a>
           </div>
         </article>
 
@@ -451,76 +457,108 @@
         </div>
       </div>
 
-      <!-- Day 2: 1/2 -->
+      <!-- Day 2: 1/2 全日走馬瀨 -->
       <div id="d2" class="day-panel">
         <div class="day-banner">
-          <h2>Day 2｜走馬瀨深度玩 × 梅嶺梅子雞賞梅</h2>
-          <p>慢節奏玩滿農場專案設施與特技秀，中午吃冬季限定的梅子雞鍋順便賞梅。</p>
+          <h2>Day 2｜一整天都在走馬瀨農場玩透透！</h2>
+          <p>園區佔地 120 公頃（4 個大安森林公園大），不趕點把專案活動與特技秀全部玩滿，晚餐再去吃善化溫體牛肉爐／湯。</p>
           <div class="chip-row">
-            <span class="chip">🎪 免費特技秀</span>
-            <span class="chip">🏨 續住 NT$3,599（特定假日不加價）</span>
+            <span class="chip">🎪 烏克蘭特技秀</span>
+            <span class="chip">🫧 泡泡星球親子館</span>
+            <span class="chip">🏨 續住 NT$3,599</span>
           </div>
         </div>
         <div class="day-map-card">
-          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 走馬瀨 → ② 梅嶺梅子雞／賞梅 → ③ 南瀛天文館／彩繪村</span></div>
+          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 全日走馬瀨農場 → ② 晚餐：善化溫體牛肉爐／湯</span></div>
           <div id="dmap-d2" class="day-map-canvas"></div>
         </div>
 
         <article class="stop-card">
           <div class="stop-top"><span class="time-pill">08:00–09:00</span><span class="cat-pill cat-food">早餐</span></div>
           <div class="stop-title">蘭花會館 中西式自助早餐</div>
-          <div class="stop-desc">專案內含依房型早餐券，吃飽飽準備去草原放電。</div>
+          <div class="stop-desc">專案內含依房型早餐券，吃飽飽直接開啟整天農場行程。</div>
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">09:30–12:00</span><span class="cat-pill cat-spot">園區體驗</span></div>
-          <div class="stop-title">走馬瀨農場｜外國特技秀＋動物區＋草原</div>
-          <div class="stop-desc">記得先確認當日<strong>外國特技秀</strong>場次時間（免費觀賞），接著逛可愛動物區、踏青步道，有剩的滑草／射箭體驗券今天也能用完。</div>
+          <div class="stop-top"><span class="time-pill">09:30–12:00</span><span class="cat-pill cat-spot">上午場・專案活動</span></div>
+          <div class="stop-title">烏克蘭特技秀＋滑草＋射箭＋小火車</div>
+          <div class="stop-desc">
+            • <strong>10:30 烏克蘭特技秀</strong>（週六正常演出，專案免費觀賞；其他場次 13:30／15:30）<br />
+            • 用完專案贈送的 <strong>滑草券（每房 2 張）</strong> 與 <strong>射箭體驗一次</strong><br />
+            • 順路搭 <strong>遊園小火車</strong> 繞牧草大草原、看 <strong>哈薩克飆馬特技秀</strong>（依現場場次）
+          </div>
           <div class="stop-actions">
-            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=走馬瀨農場" target="_blank" rel="noopener">🧭 走馬瀨位置</a>
+            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=走馬瀨農場" target="_blank" rel="noopener">🧭 走馬瀨園區</a>
             <button class="act-btn" onclick="jumpToMap('zoumalai')">🗺️ 看地圖</button>
           </div>
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">12:15–14:15</span><span class="cat-pill cat-food">冬季限定午餐</span></div>
-          <div class="stop-title">楠西梅嶺｜梅子雞大餐＋賞梅步道</div>
-          <div class="stop-desc">1 月正是<strong>梅嶺梅花季</strong>！距走馬瀨 <span class="dist-inline">約 20 分</span>。推薦吃熱騰騰的<strong>梅子雞鍋／薑黃土雞</strong>（福來百年老梅園、文川梅子雞），12–1 月還能體驗採「仙桃」；若不想上山也可改去玉井吃<strong>鼎立熱炒／連環泡芒果乾</strong>。</div>
-          <div class="stop-actions">
-            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=福來梅子雞+梅嶺店" target="_blank" rel="noopener">🧭 福來梅子雞</a>
-            <a class="act-btn" href="https://www.google.com/maps/search/?api=1&query=文川梅子雞" target="_blank" rel="noopener">🧭 文川梅子雞</a>
+          <div class="stop-top"><span class="time-pill">12:00–13:15</span><span class="cat-pill cat-food">午餐</span></div>
+          <div class="stop-title">走馬瀨農場內餐廳用餐／休息</div>
+          <div class="stop-desc">不用開車進出園區，吃完直接在裡面接著玩下午場最輕鬆。</div>
+        </article>
+
+        <article class="stop-card">
+          <div class="stop-top"><span class="time-pill">13:30–16:30</span><span class="cat-pill cat-spot">下午場・親子放電</span></div>
+          <div class="stop-title">「泡泡星球」親子館＋可愛動物園＋藝品館</div>
+          <div class="stop-desc">
+            • <strong>泡泡星球親子館</strong>（薑餅人主題球池、溜滑梯，4 歲與 8 歲超放電）<br />
+            • <strong>田園藝品館</strong>（專案含 12 歲以下入園券）＋<strong>可愛動物區</strong>＋<strong>牧草大草原</strong><br />
+            • 也可加購玩 <strong>腳踏船、碰碰船、高爾夫打擊</strong> <span class="warn-inline">戲水世界冬季不開放</span>
           </div>
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">14:30–16:30</span><span class="cat-pill cat-spot">順遊景點</span></div>
-          <div class="stop-title">大內龍貓彩繪村 或 南瀛天文館（二選一）</div>
-          <div class="stop-desc">想輕鬆拍照選<strong>大內龍貓彩繪村</strong>；想吹冷氣看星象劇場選<strong>南瀛天文館</strong>（距走馬瀨約 10 分，小孩會很愛！）。</div>
+          <div class="stop-top"><span class="time-pill">17:30–19:30</span><span class="cat-pill cat-food">晚餐・溫體牛肉鍋</span></div>
+          <div class="stop-title">善化｜恬鑫四季溫體牛肉火鍋 或 阿牛仔（非阿裕）</div>
+          <div class="stop-desc">
+            距走馬瀨 <span class="dist-inline">約 20 分</span>，兩間週六晚上都有開：<br />
+            • <strong>恬鑫四季溫體牛肉火鍋（善化店）</strong>：評分 <strong>4.9</strong>｜善化區文昌路 8-6 號（週六 17:00–22:30，適合吃整鍋！）<br />
+            • <strong>阿牛仔牛肉湯（善化店）</strong>：評分 <strong>4.5</strong>｜中華路 170 號（11:00–21:30，也有牛肉爐）
+          </div>
           <div class="stop-actions">
-            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=南瀛天文館" target="_blank" rel="noopener">🧭 南瀛天文館</a>
-            <a class="act-btn" href="https://www.google.com/maps/search/?api=1&query=大內龍貓公車站" target="_blank" rel="noopener">🧭 龍貓彩繪村</a>
+            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=恬鑫四季溫體牛肉火鍋+善化店" target="_blank" rel="noopener">🧭 恬鑫四季牛鍋</a>
+            <a class="act-btn" href="https://www.google.com/maps/search/?api=1&query=阿牛仔牛肉湯+善化店+中華路170號" target="_blank" rel="noopener">🧭 阿牛仔牛肉湯</a>
           </div>
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">17:00 後</span><span class="cat-pill cat-hotel">續住</span></div>
-          <div class="stop-title">返回走馬瀨農場休息（續住精緻四人房）</div>
-          <div class="stop-desc">1/2 晚為專案「特定假日不加價」<strong>NT$3,599</strong>，晚上享受山區安靜氛圍。</div>
+          <div class="stop-top"><span class="time-pill">20:00 後</span><span class="cat-pill cat-hotel">續住</span></div>
+          <div class="stop-title">返回走馬瀨農場（續住精緻四人房）</div>
+          <div class="stop-desc">1/2 晚為專案「特定假日不加價」<strong>NT$3,599</strong>，回房好好休息。</div>
         </article>
+
+        <div class="backup-section">
+          <div class="backup-head">
+            <span class="backup-badge">彈性順遊</span>
+            <span class="backup-sub">如果提早玩完可參考</span>
+          </div>
+          <div class="backup-list">
+            <div class="backup-item">
+              <div class="backup-item-title">南瀛天文館 ／ 梅嶺賞梅梅子雞</div>
+              <div class="backup-item-desc">南瀛天文館距走馬瀨約 10 分（室內星象劇場）；1 月正好也是楠西梅嶺梅花季（車程約 20 分）。</div>
+              <div class="backup-nav-row">
+                <a class="backup-nav-btn" href="https://www.google.com/maps/search/?api=1&query=南瀛天文館" target="_blank" rel="noopener">🧭 南瀛天文館</a>
+                <a class="backup-nav-btn" href="https://www.google.com/maps/search/?api=1&query=福來梅子雞+梅嶺店" target="_blank" rel="noopener">🧭 梅嶺賞梅</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- Day 3: 1/3 -->
       <div id="d3" class="day-panel">
         <div class="day-banner">
-          <h2>Day 3｜退房 → 烏山頭水庫 → 北返賦歸</h2>
-          <p>11:00 前退房，順路北上逛湖景園區，東山服務區補電後輕鬆回家。</p>
+          <h2>Day 3｜退房 → 烏山頭水庫 → 牛肉鍋 → 北返</h2>
+          <p>11:00 前退房，順路逛湖景園區，中午吃一鍋台南溫體牛再上國道回家！</p>
           <div class="chip-row">
             <span class="chip">⏰ 11:00 前退房</span>
-            <span class="chip">⚡ 回程國 3 東山超充</span>
+            <span class="chip">🍲 收假前牛肉火鍋</span>
           </div>
         </div>
         <div class="day-map-card">
-          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 走馬瀨 → ② 烏山頭水庫 → ③ 東山超充 → 北返</span></div>
+          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 走馬瀨 → ② 烏山頭水庫 → ③ 牛肉鍋／湯 → 東山超充北返</span></div>
           <div id="dmap-d3" class="day-map-canvas"></div>
         </div>
 
@@ -531,7 +569,7 @@
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">11:30–13:30</span><span class="cat-pill cat-spot">湖景順遊</span></div>
+          <div class="stop-top"><span class="time-pill">11:30–13:00</span><span class="cat-pill cat-spot">湖景順遊</span></div>
           <div class="stop-title">烏山頭水庫風景區／八田與一紀念園區</div>
           <div class="stop-desc">由南往北超順路，距走馬瀨 <span class="dist-inline">約 20 分</span>。日式宿舍建築好拍，湖畔草坪寬敞適合收假前最後一次散步。</div>
           <div class="stop-actions">
@@ -541,7 +579,20 @@
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">14:00–15:00</span><span class="cat-pill cat-charge">⚡ 補電／休息</span></div>
+          <div class="stop-top"><span class="time-pill">13:15–14:30</span><span class="cat-pill cat-food">收假午餐・牛肉爐</span></div>
+          <div class="stop-title">溫體牛肉鍋二選一（皆非阿裕）</div>
+          <div class="stop-desc">
+            • <strong>善化｜合化牛肉湯＆爐</strong>（最順路！週日 11:00–14:30，鳥蛋肉燥飯吃到飽）<br />
+            • <strong>永康｜三大牛肉火鍋－文化店</strong>（4.3 分，氣派舒適旗艦館，週日 11:00–15:30，建議先線上訂位或早點登記候位）
+          </div>
+          <div class="stop-actions">
+            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=三大牛肉火鍋+文化店+永善二街158號" target="_blank" rel="noopener">🧭 三大牛肉火鍋</a>
+            <a class="act-btn" href="https://www.google.com/maps/search/?api=1&query=合化牛肉湯+台南市善化區三民路1-43號" target="_blank" rel="noopener">🧭 合化牛肉湯</a>
+          </div>
+        </article>
+
+        <article class="stop-card">
+          <div class="stop-top"><span class="time-pill">14:45–15:30</span><span class="cat-pill cat-charge">⚡ 補電／休息</span></div>
           <div class="stop-title">國3 東山服務區補電 → 北返</div>
           <div class="stop-desc">國道 3 號北上最順路的補給點，補滿電、買點零嘴就可以一路順順回家囉！</div>
           <div class="stop-actions">
@@ -558,7 +609,7 @@
         <button class="fpill active" onclick="filterCat('all', this)">全部點位</button>
         <button class="fpill" onclick="filterCat('hotel', this)">🏨 住宿</button>
         <button class="fpill" onclick="filterCat('spot', this)">🌳 景點</button>
-        <button class="fpill" onclick="filterCat('food', this)">🍜 美食</button>
+        <button class="fpill" onclick="filterCat('food', this)">🥩 牛肉湯／鍋</button>
         <button class="fpill" onclick="filterCat('charge', this)">⚡ 充電站</button>
       </div>
       <div id="trip-map"></div>
@@ -583,7 +634,7 @@
         </div>
         <ul class="perk-list">
           <li>蘭花會館客房住宿兩晚（免費入園門票、免費停車）</li>
-          <li>免費觀賞外國特技秀</li>
+          <li>免費觀賞外國特技秀（烏克蘭特技秀 10:30／13:30／15:30）</li>
           <li>依房型附中西式自助早餐券</li>
           <li>依房型贈送射箭體驗一次、田園藝品館入園券（適合 12 歲以下兒童）</li>
           <li>每房贈送 2 張滑草券、「好想兔」限定禮一份</li>
@@ -596,6 +647,14 @@
       </div>
 
       <div class="info-card">
+        <h3><span>🥩 牛肉湯／牛肉鍋口袋名單（非阿裕）</span><span class="cat-pill cat-food">精選</span></h3>
+        <div class="info-note"><strong>1. 合化牛肉湯＆爐（善化區三民路 1-43 號）</strong><br />4.6 分｜週五 10:30–14:00、17:00–21:00；週六日 11:00–14:30、17:00–21:00。鳥蛋肉燥飯與麥茶無限續，親子大推！</div>
+        <div class="info-note"><strong>2. 恬鑫四季溫體牛肉火鍋－善化店（文昌路 8-6 號）</strong><br />4.9 分｜週五 11:30–13:30、17:30–22:00；週六 11:00–14:30、17:00–22:30。適合晚上圍爐吃整鍋！</div>
+        <div class="info-note"><strong>3. 阿牛仔牛肉湯－善化店（中華路 170 號）</strong><br />4.5 分｜週二～日 11:00–21:30 全天營業不午休，時間最彈性。</div>
+        <div class="info-note"><strong>4. 三大牛肉火鍋－文化店（永康區永善二街 158 號）</strong><br />4.3 分｜週五 11:00–14:30、17:00–21:00；週六日 11:00–15:30、16:30–21:00。氣派旗艦店，建議先預約。</div>
+      </div>
+
+      <div class="info-card">
         <h3><span>⚡ 周邊電動車充電站</span><span class="cat-pill cat-charge">順路補給</span></h3>
         <div class="info-note">
           <strong>1. Tesla 超充｜國3 東山服務區</strong><br />
@@ -603,7 +662,7 @@
         </div>
         <div class="info-note">
           <strong>2. Tesla 超充｜台南善化（生活飲料／三皇生物科技）</strong><br />
-          台南市善化區成功路 427 號｜24H 開放（停車 $20／小時），去水道博物館或善化吃牛肉湯很順路。
+          台南市善化區成功路 427 號｜24H 開放（停車 $20／小時），去善化吃牛肉湯很順路。
         </div>
         <div class="info-note">
           <strong>3. 中油善化進學站一快充站（CCS1/CCS2）</strong><br />
@@ -643,35 +702,35 @@
   <script>
     const CAT_STYLE = {
       spot: { color: '#10b981', label: '🌳' },
-      food: { color: '#f59e0b', label: '🍜' },
+      food: { color: '#f59e0b', label: '🥩' },
       hotel: { color: '#a855f7', label: '🏨' },
       charge: { color: '#06b6d4', label: '⚡' }
     };
 
     const POIS = [
-      { id: 'zoumalai',     name: '走馬瀨農場（蘭花會館）',       day: '1/1–1/3 住宿核心', cat: 'hotel',  lat: 23.1332, lng: 120.4272, q: '走馬瀨農場 台南市大內區二溪里其子瓦60號', note: '已訂兩晚精緻四人房，含免費門票、早餐、特技秀、滑草與射箭體驗。' },
-      { id: 'waterworks',   name: '臺南山上花園水道博物館',       day: '1/1 Day 1',       cat: 'spot',   lat: 23.0956, lng: 120.3621, q: '臺南山上花園水道博物館', note: '09:30–17:30（16:30停售票），6 歲以下免費，紅磚建築＋沙坑草坪。' },
-      { id: 'shugu',        name: '樹谷生活科學館（雨天備案）',   day: '1/1 備案',        cat: 'spot',   lat: 23.0992, lng: 120.2856, q: '樹谷生活科學館 台南市新市區中心東路12號', note: '室內恐龍與長毛象展館（旁有樹谷農場），09:00–17:00，全票 80 元。' },
-      { id: 'shanhua_beef', name: '善化市區溫體牛肉湯',           day: '1/1 午餐',        cat: 'food',   lat: 23.1325, lng: 120.2966, q: '善化 溫體牛肉湯', note: '下國道順路吃善化溫體牛。' },
-      { id: 'meiling',      name: '楠西梅嶺（福來梅子雞／賞梅）', day: '1/2 冬季限定午餐', cat: 'food',   lat: 23.1846, lng: 120.5469, q: '福來梅子雞 梅嶺店', note: '1 月正值梅嶺梅花季！熱騰騰梅子雞鍋＋輕鬆賞梅步道。' },
-      { id: 'astro',        name: '南瀛天文館',                   day: '1/2 順遊',        cat: 'spot',   lat: 23.1186, lng: 120.3910, q: '南瀛天文館', note: '距走馬瀨約 10 分，室內星象劇場適合親子。' },
-      { id: 'totoro',       name: '大內龍貓公車站彩繪村',         day: '1/2 順遊',        cat: 'spot',   lat: 23.1219, lng: 120.3596, q: '大內龍貓公車站', note: '輕鬆散步拍照小點。' },
-      { id: 'wushantou',    name: '烏山頭水庫／八田與一紀念園區', day: '1/3 順遊',        cat: 'spot',   lat: 23.2044, lng: 120.3646, q: '烏山頭水庫風景區', note: '湖景＋日式宿舍群，北返超順路。' },
-      { id: 'chg_dongshan', name: '⚡ Tesla 超充 國3東山服務區',   day: '1/1 & 1/3 順路',  cat: 'charge', lat: 23.2838, lng: 120.4077, q: '東山服務區 Tesla Supercharger', note: '國道 3 號最順路補給點。' },
-      { id: 'chg_shanhua',  name: '⚡ Tesla 超充 台南善化',       day: '善化順路補電',    cat: 'charge', lat: 23.1281, lng: 120.3125, q: 'Tesla Supercharger 台南市善化區成功路427號', note: '生活飲料（三皇生物科技），24H 開放，停車 $20／小時。' },
-      { id: 'chg_jinxue',   name: '⚡ 中油善化進學站快充',         day: '善化 CCS1/CCS2',  cat: 'charge', lat: 23.1341, lng: 120.2916, q: '中油 進學站 快充 善化', note: 'CCS1×2 / CCS2×2，附廁所與車主休息室。' }
+      { id: 'zoumalai',     name: '走馬瀨農場（蘭花會館）',       day: '1/1–1/3 全日主場', cat: 'hotel',  lat: 23.1332, lng: 120.4272, q: '走馬瀨農場 台南市大內區二溪里其子瓦60號', note: '已訂兩晚精緻四人房，120 公頃大園區，含特技秀、滑草、射箭、泡泡星球親子館。' },
+      { id: 'waterworks',   name: '臺南山上花園水道博物館',       day: '1/1 Day 1',        cat: 'spot',   lat: 23.0956, lng: 120.3621, q: '臺南山上花園水道博物館', note: '09:30–17:30（16:30停售票），6 歲以下免費，紅磚建築＋沙坑草坪。' },
+      { id: 'shugu',        name: '樹谷生活科學館（雨天備案）',   day: '1/1 備案',         cat: 'spot',   lat: 23.0992, lng: 120.2856, q: '樹谷生活科學館 台南市新市區中心東路12號', note: '室內恐龍與長毛象展館（旁有樹谷農場），09:00–17:00，全票 80 元。' },
+      { id: 'hehua_beef',   name: '合化牛肉湯＆爐（善化）',       day: '1/1 午餐／1/3 備選', cat: 'food', lat: 23.1288, lng: 120.2896, q: '合化牛肉湯 台南市善化區三民路1-43號', note: '4.6 分｜鳥蛋肉燥飯與麥茶無限續，非阿裕！' },
+      { id: 'tianxin_beef', name: '恬鑫四季溫體牛肉火鍋（善化）', day: '1/2 晚餐推薦',     cat: 'food',   lat: 23.1322, lng: 120.2913, q: '恬鑫四季溫體牛肉火鍋 善化店', note: '4.9 分｜善化區文昌路 8-6 號，適合整鍋吃溫體牛。' },
+      { id: 'aniu_beef',    name: '阿牛仔牛肉湯（善化）',         day: '1/1 & 1/2 晚餐',   cat: 'food',   lat: 23.1363, lng: 120.2994, q: '阿牛仔牛肉湯 善化店 中華路170號', note: '4.5 分｜11:00–21:30 全天不午休，時間最彈性。' },
+      { id: 'sanda_beef',   name: '三大牛肉火鍋－文化店（永康）', day: '1/3 午餐選項',     cat: 'food',   lat: 23.0124, lng: 120.2580, q: '三大牛肉火鍋 文化店 永善二街158號', note: '4.3 分｜氣派旗艦店（非阿裕），建議先預約。' },
+      { id: 'wushantou',    name: '烏山頭水庫／八田與一紀念園區', day: '1/3 順遊',         cat: 'spot',   lat: 23.2044, lng: 120.3646, q: '烏山頭水庫風景區', note: '湖景＋日式宿舍群，北返超順路。' },
+      { id: 'chg_dongshan', name: '⚡ Tesla 超充 國3東山服務區',   day: '1/1 & 1/3 順路',   cat: 'charge', lat: 23.2838, lng: 120.4077, q: '東山服務區 Tesla Supercharger', note: '國道 3 號最順路補給點。' },
+      { id: 'chg_shanhua',  name: '⚡ Tesla 超充 台南善化',       day: '善化順路補電',     cat: 'charge', lat: 23.1281, lng: 120.3125, q: 'Tesla Supercharger 台南市善化區成功路427號', note: '生活飲料（三皇生物科技），24H 開放，停車 $20／小時。' },
+      { id: 'chg_jinxue',   name: '⚡ 中油善化進學站快充',         day: '善化 CCS1/CCS2',   cat: 'charge', lat: 23.1341, lng: 120.2916, q: '中油 進學站 快充 善化', note: 'CCS1×2 / CCS2×2，附廁所與車主休息室。' }
     ];
 
     const ROUTES = {
-      d1: [[23.2838,120.4077],[23.1325,120.2966],[23.0956,120.3621],[23.1332,120.4272]],
-      d2: [[23.1332,120.4272],[23.1846,120.5469],[23.1186,120.3910],[23.1332,120.4272]],
-      d3: [[23.1332,120.4272],[23.2044,120.3646],[23.2838,120.4077]]
+      d1: [[23.2838,120.4077],[23.1288,120.2896],[23.0956,120.3621],[23.1332,120.4272]],
+      d2: [[23.1332,120.4272],[23.1322,120.2913],[23.1332,120.4272]],
+      d3: [[23.1332,120.4272],[23.2044,120.3646],[23.1288,120.2896],[23.2838,120.4077]]
     };
 
     const DAY_OVERVIEWS = {
-      d1: { color: '#38bdf8', ids: ['chg_dongshan', 'shanhua_beef', 'waterworks', 'zoumalai'] },
-      d2: { color: '#10b981', ids: ['zoumalai', 'meiling', 'astro'] },
-      d3: { color: '#a855f7', ids: ['zoumalai', 'wushantou', 'chg_dongshan'] }
+      d1: { color: '#38bdf8', ids: ['chg_dongshan', 'hehua_beef', 'waterworks', 'zoumalai'] },
+      d2: { color: '#10b981', ids: ['zoumalai', 'tianxin_beef'] },
+      d3: { color: '#a855f7', ids: ['zoumalai', 'wushantou', 'hehua_beef', 'chg_dongshan'] }
     };
 
     let map = null;
@@ -682,7 +741,7 @@
 
     function initMap() {
       if (map) return;
-      map = L.map('trip-map', { scrollWheelZoom: true }).setView([23.14, 120.38], 11);
+      map = L.map('trip-map', { scrollWheelZoom: true }).setView([23.12, 120.35], 11);
       L.tileLayer('https://mt{s}.google.com/vt/lyrs=m&x={x}&y={y}&z={z}&hl=zh-TW', {
         subdomains: ['0', '1', '2', '3'], attribution: '&copy; Google Maps', maxZoom: 20
       }).addTo(map);

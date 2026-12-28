@@ -372,7 +372,7 @@
         </button>
         <button class="seg-btn" onclick="switchDay('d3', this)">
           <span class="d-top">1/3 日</span>
-          <span class="d-sub">烏山頭→牛鍋</span>
+          <span class="d-sub">孔廟→牛鍋</span>
         </button>
       </div>
 
@@ -550,40 +550,45 @@
       <!-- Day 3: 1/3 -->
       <div id="d3" class="day-panel">
         <div class="day-banner">
-          <h2>Day 3｜退房 → 烏山頭水庫 → 牛肉鍋 → 北返</h2>
-          <p>11:00 前退房，順路逛湖景園區，中午吃一鍋台南溫體牛再上國道回家！</p>
+          <h2>Day 3｜退房 → 臺南孔廟 → 牛肉鍋 → 北返</h2>
+          <p>11:00 前退房進市區走走「全臺首學」與府中街老街，順便補電，中午吃一鍋溫體牛再回家！</p>
           <div class="chip-row">
             <span class="chip">⏰ 11:00 前退房</span>
+            <span class="chip">🏛️ 臺南孔廟＋府中街</span>
             <span class="chip">🍲 收假前牛肉火鍋</span>
           </div>
         </div>
         <div class="day-map-card">
-          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 走馬瀨 → ② 烏山頭水庫 → ③ 牛肉鍋／湯 → 東山超充北返</span></div>
+          <div class="day-map-bar"><span>當天路線總覽</span><span class="seq">① 走馬瀨 → ② 臺南孔廟 → ③ 三大牛肉火鍋 → 東山超充北返</span></div>
           <div id="dmap-d3" class="day-map-canvas"></div>
         </div>
 
         <article class="stop-card">
           <div class="stop-top"><span class="time-pill">08:00–11:00</span><span class="cat-pill cat-hotel">早餐／退房</span></div>
           <div class="stop-title">中西式自助早餐 → 11:00 前退房</div>
-          <div class="stop-desc">確認「好想兔」限定禮、充電器與小朋友外套都已收齊。</div>
+          <div class="stop-desc">確認「好想兔」限定禮、充電器與小朋友外套都已收齊，往台南中西區出發 <span class="dist-inline">約 40 分</span>。</div>
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">11:30–13:00</span><span class="cat-pill cat-spot">湖景順遊</span></div>
-          <div class="stop-title">烏山頭水庫風景區／八田與一紀念園區</div>
-          <div class="stop-desc">由南往北超順路，距走馬瀨 <span class="dist-inline">約 20 分</span>。日式宿舍建築好拍，湖畔草坪寬敞適合收假前最後一次散步。</div>
+          <div class="stop-top"><span class="time-pill">11:45–13:15</span><span class="cat-pill cat-spot">市區古蹟</span></div>
+          <div class="stop-title">臺南孔廟＋府中街老街（順便補電⚡）</div>
+          <div class="stop-desc">
+            • <strong>臺南孔廟</strong>（南門路 2 號｜週日 <strong>08:30–17:20</strong>，17:00 停售票）：2026 新票價為全票 <strong>70 元</strong>、學生優惠票 <strong>35 元</strong>、<strong>未滿 6 歲免票</strong>。<br />
+            • 穿過泮宮石坊就是對面<strong>府中街老街</strong>，假日有市集與小吃很熱鬧！<br />
+            • <strong>停車＋補電撇步</strong>：車可停旁邊<strong>臺南市美術館二館地下停車場</strong>（內有 <strong>8 支 Tesla 超充</strong>），步行 3 分鐘就到孔廟。
+          </div>
           <div class="stop-actions">
-            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=烏山頭水庫風景區" target="_blank" rel="noopener">🧭 導航烏山頭</a>
-            <button class="act-btn" onclick="jumpToMap('wushantou')">🗺️ 看地圖</button>
+            <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=臺南孔廟+南門路2號" target="_blank" rel="noopener">🧭 導航臺南孔廟</a>
+            <a class="act-btn" href="https://www.google.com/maps/search/?api=1&query=臺南市美術館二館+停車場" target="_blank" rel="noopener">⚡ 南美館2館停車</a>
           </div>
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">13:15–14:30</span><span class="cat-pill cat-food">收假午餐・牛肉爐</span></div>
+          <div class="stop-top"><span class="time-pill">13:30–14:45</span><span class="cat-pill cat-food">收假午餐・牛肉爐</span></div>
           <div class="stop-title">溫體牛肉鍋二選一（皆非阿裕）</div>
           <div class="stop-desc">
-            • <strong>善化｜合化牛肉湯＆爐</strong>（最順路！週日 11:00–14:30，鳥蛋肉燥飯吃到飽）<br />
-            • <strong>永康｜三大牛肉火鍋－文化店</strong>（4.3 分，氣派舒適旗艦館，週日 11:00–15:30，建議先線上訂位或早點登記候位）
+            • <strong>永康｜三大牛肉火鍋－文化店</strong>（距孔廟 <span class="dist-inline">約 15–20 分</span>｜4.3 分，氣派旗艦館，週日 11:00–15:30，建議先預約或候位）<br />
+            • <strong>善化｜合化牛肉湯＆爐</strong>（往北更順路，週日 11:00–14:30，鳥蛋肉燥飯吃到飽）
           </div>
           <div class="stop-actions">
             <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=三大牛肉火鍋+文化店+永善二街158號" target="_blank" rel="noopener">🧭 三大牛肉火鍋</a>
@@ -592,14 +597,30 @@
         </article>
 
         <article class="stop-card">
-          <div class="stop-top"><span class="time-pill">14:45–15:30</span><span class="cat-pill cat-charge">⚡ 補電／休息</span></div>
-          <div class="stop-title">國3 東山服務區補電 → 北返</div>
-          <div class="stop-desc">國道 3 號北上最順路的補給點，補滿電、買點零嘴就可以一路順順回家囉！</div>
+          <div class="stop-top"><span class="time-pill">15:15–16:00</span><span class="cat-pill cat-charge">⚡ 補電／北返</span></div>
+          <div class="stop-title">國3 東山服務區休息 → 北返賦歸</div>
+          <div class="stop-desc">若已在南美館二館補滿電，可直接上國道一路北返；若需要休息或再補電可順停東山服務區。</div>
           <div class="stop-actions">
             <a class="act-btn act-nav" href="https://www.google.com/maps/search/?api=1&query=東山服務區+Tesla+Supercharger" target="_blank" rel="noopener">🧭 導航東山超充</a>
             <button class="act-btn" onclick="jumpToMap('chg_dongshan')">🗺️ 看地圖</button>
           </div>
         </article>
+
+        <div class="backup-section">
+          <div class="backup-head">
+            <span class="backup-badge">彈性替換</span>
+            <span class="backup-sub">不想進市區塞車的話</span>
+          </div>
+          <div class="backup-list">
+            <div class="backup-item">
+              <div class="backup-item-title">烏山頭水庫風景區／八田與一紀念園區</div>
+              <div class="backup-item-desc">距走馬瀨約 20 分，北返超順路，湖景與日式宿舍群散步很舒服。</div>
+              <div class="backup-nav-row">
+                <a class="backup-nav-btn" href="https://www.google.com/maps/search/?api=1&query=烏山頭水庫風景區" target="_blank" rel="noopener">🧭 導航烏山頭</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -715,7 +736,9 @@
       { id: 'tianxin_beef', name: '恬鑫四季溫體牛肉火鍋（善化）', day: '1/2 晚餐推薦',     cat: 'food',   lat: 23.1322, lng: 120.2913, q: '恬鑫四季溫體牛肉火鍋 善化店', note: '4.9 分｜善化區文昌路 8-6 號，適合整鍋吃溫體牛。' },
       { id: 'aniu_beef',    name: '阿牛仔牛肉湯（善化）',         day: '1/1 & 1/2 晚餐',   cat: 'food',   lat: 23.1363, lng: 120.2994, q: '阿牛仔牛肉湯 善化店 中華路170號', note: '4.5 分｜11:00–21:30 全天不午休，時間最彈性。' },
       { id: 'sanda_beef',   name: '三大牛肉火鍋－文化店（永康）', day: '1/3 午餐選項',     cat: 'food',   lat: 23.0124, lng: 120.2580, q: '三大牛肉火鍋 文化店 永善二街158號', note: '4.3 分｜氣派旗艦店（非阿裕），建議先預約。' },
-      { id: 'wushantou',    name: '烏山頭水庫／八田與一紀念園區', day: '1/3 順遊',         cat: 'spot',   lat: 23.2044, lng: 120.3646, q: '烏山頭水庫風景區', note: '湖景＋日式宿舍群，北返超順路。' },
+      { id: 'confucius',    name: '臺南孔廟＋府中街老街',         day: '1/3 市區古蹟',     cat: 'spot',   lat: 22.9904, lng: 120.2043, q: '臺南孔廟 南門路2號', note: '08:30–17:20，全票 70／學生 35／未滿 6 歲免票，對面就是府中街。' },
+      { id: 'chg_art2',     name: '⚡ Tesla 超充 南美館二館',       day: '1/3 孔廟旁停車',   cat: 'charge', lat: 22.9901, lng: 120.2007, q: '臺南市美術館二館 停車場', note: '地下停車場 8 支 Tesla 超充，步行 3 分鐘到孔廟。' },
+      { id: 'wushantou',    name: '烏山頭水庫（彈性替換）',       day: '1/3 替換選項',     cat: 'spot',   lat: 23.2044, lng: 120.3646, q: '烏山頭水庫風景區', note: '不想進市區塞車可改走這，北返超順路。' },
       { id: 'chg_dongshan', name: '⚡ Tesla 超充 國3東山服務區',   day: '1/1 & 1/3 順路',   cat: 'charge', lat: 23.2838, lng: 120.4077, q: '東山服務區 Tesla Supercharger', note: '國道 3 號最順路補給點。' },
       { id: 'chg_shanhua',  name: '⚡ Tesla 超充 台南善化',       day: '善化順路補電',     cat: 'charge', lat: 23.1281, lng: 120.3125, q: 'Tesla Supercharger 台南市善化區成功路427號', note: '生活飲料（三皇生物科技），24H 開放，停車 $20／小時。' },
       { id: 'chg_jinxue',   name: '⚡ 中油善化進學站快充',         day: '善化 CCS1/CCS2',   cat: 'charge', lat: 23.1341, lng: 120.2916, q: '中油 進學站 快充 善化', note: 'CCS1×2 / CCS2×2，附廁所與車主休息室。' }
@@ -724,13 +747,13 @@
     const ROUTES = {
       d1: [[23.2838,120.4077],[23.1288,120.2896],[23.0956,120.3621],[23.1332,120.4272]],
       d2: [[23.1332,120.4272],[23.1322,120.2913],[23.1332,120.4272]],
-      d3: [[23.1332,120.4272],[23.2044,120.3646],[23.1288,120.2896],[23.2838,120.4077]]
+      d3: [[23.1332,120.4272],[22.9904,120.2043],[23.0124,120.2580],[23.2838,120.4077]]
     };
 
     const DAY_OVERVIEWS = {
       d1: { color: '#38bdf8', ids: ['chg_dongshan', 'hehua_beef', 'waterworks', 'zoumalai'] },
       d2: { color: '#10b981', ids: ['zoumalai', 'tianxin_beef'] },
-      d3: { color: '#a855f7', ids: ['zoumalai', 'wushantou', 'hehua_beef', 'chg_dongshan'] }
+      d3: { color: '#a855f7', ids: ['zoumalai', 'confucius', 'sanda_beef', 'chg_dongshan'] }
     };
 
     let map = null;
